@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card - Daniel Carter</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 16px;
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #2b2b2b;
+      background-color: #eef1f5;
+    }
+
+    .card {
+      width: 420px;
+      max-width: 100%;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border: 1px solid #d5dbe3;
+      border-top: 6px solid #1f3a5f;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(31, 58, 95, 0.12);
+    }
+
+    /* ---------- Header ---------- */
+    .header {
+      padding: 32px 30px 24px;
+      text-align: center;
+      border-bottom: 1px solid #e3e7ed;
+    }
+
+    .photo {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 16px;
+      border: 3px solid #1f3a5f;
+      border-radius: 50%;
+      overflow: hidden;
+      background-color: #dfe5ec;
+      color: #1f3a5f;
+      font-size: 38px;
+      line-height: 114px;
+      text-align: center;
+    }
+
+    .photo img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .name {
+      font-size: 26px;
+      font-weight: normal;
+      color: #1f3a5f;
+      letter-spacing: 0.5px;
+    }
+
+    .title {
+      margin-top: 6px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+      color: #6b7685;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    /* ---------- Sections ---------- */
+    .section {
+      padding: 20px 30px;
+      border-bottom: 1px solid #e3e7ed;
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section h2 {
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      font-weight: bold;
+      color: #1f3a5f;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-bottom: 2px solid #1f3a5f;
+      width: 100%;
+    }
+
+    .section p {
+      font-size: 14.5px;
+      line-height: 1.7;
+      text-align: justify;
+      color: #444;
+    }
+
+    /* ---------- Education ---------- */
+    .edu {
+      margin-bottom: 14px;
+    }
+
+    .edu:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .edu .degree {
+      font-size: 15px;
+      font-weight: bold;
+      color: #2b2b2b;
+    }
+
+    .edu .year {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12.5px;
+      color: #6b7685;
+      white-space: nowrap;
+    }
+
+    .edu .school {
+      font-size: 14px;
+      font-style: italic;
+      color: #555;
+    }
+
+    .edu .detail {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12.5px;
+      color: #6b7685;
+      margin-top: 2px;
+    }
+
+    /* ---------- Contact ---------- */
+    .contact {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .contact td {
+      padding: 6px 0;
+      vertical-align: top;
+    }
+
+    .contact td.label {
+      width: 95px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12.5px;
+      font-weight: bold;
+      color: #1f3a5f;
+    }
+
+    .contact a {
+      color: #2b2b2b;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      color: #1f3a5f;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <div class="header">
+      <!-- Place a photo named "photo.jpg" in this folder; initials show until then. -->
+      <div class="photo">
+        DC
+        <img src="photo.jpg" alt="Photo of Daniel Carter" onerror="this.remove()">
+      </div>
+      <h1 class="name">Daniel Carter</h1>
+      <p class="title">Software Engineering Student</p>
+    </div>
+
+    <div class="section">
+      <h2>About Me</h2>
+      <p>
+        I am a final-year software engineering student with a strong interest in web
+        development and database systems. I enjoy building clean, reliable applications
+        and am currently seeking an internship where I can contribute to real projects
+        and continue to grow as a developer.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+
+      <div class="edu">
+        <div class="edu-row">
+          <span class="degree">B.Sc. in Software Engineering</span>
+          <span class="year">2022 – 2026</span>
+        </div>
+        <div class="school">Northbridge University</div>
+        <div class="detail">CGPA: 3.72 / 4.00</div>
+      </div>
+
+      <div class="edu">
+        <div class="edu-row">
+          <span class="degree">Higher Secondary Certificate</span>
+          <span class="year">2020 – 2022</span>
+        </div>
+        <div class="school">Greenwood College</div>
+        <div class="detail">Science Group · GPA: 5.00 / 5.00</div>
+      </div>
+
+      <div class="edu">
+        <div class="edu-row">
+          <span class="degree">Secondary School Certificate</span>
+          <span class="year">2018 – 2020</span>
+        </div>
+        <div class="school">Riverside High School</div>
+        <div class="detail">Science Group · GPA: 5.00 / 5.00</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Contact</h2>
+      <table class="contact">
+        <tr>
+          <td class="label">Email</td>
+          <td><a href="mailto:daniel.carter@example.com">daniel.carter@example.com</a></td>
+        </tr>
+        <tr>
+          <td class="label">Phone</td>
+          <td><a href="tel:+15550142378">+1 (555) 014-2378</a></td>
+        </tr>
+        <tr>
+          <td class="label">Address</td>
+          <td>24 Maple Avenue, Springfield</td>
+        </tr>
+        <tr>
+          <td class="label">LinkedIn</td>
+          <td><a href="#">linkedin.com/in/danielcarter</a></td>
+        </tr>
+      </table>
+    </div>
+
+  </div>
+
+</body>
+</html>
